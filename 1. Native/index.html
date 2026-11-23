@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Авторизация</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header>
@@ -17,7 +17,7 @@
     <main>
         <section class="login">
             <p class="top-text">Войдите через почту или соцсети</p>
-            <form id="login-form">
+            <form id="login-form" novalidate>
                 <div class="input-login">
                     <label for="email">Почта</label>
                     <input type="email" id="email" name="email"
@@ -35,6 +35,7 @@
                 </div>
 
                 <button type="submit">Войти</button>
+                <p id="form-message"></p>
             </form>
 
             <div class="social-buttons">

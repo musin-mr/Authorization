@@ -52,13 +52,13 @@ main {
 }
 
 .input-login,
-.input-password {
+.input-pass {
     margin-top: 18px;
     text-align: left;
 }
 
 .input-login label,
-.input-password label {
+.input-pass label {
     display: block;
     width: 100%;
     text-align: center;
