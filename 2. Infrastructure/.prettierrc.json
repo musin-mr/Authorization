@@ -1,0 +1,10 @@
+{
+  "overrides": [
+    {
+      "files": "*.{ts,mjs,html,css}",
+      "options": {
+        "tabWidth": 4
+      }
+    }
+  ]
+}

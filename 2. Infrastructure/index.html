@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Авторизация</title>
+        <link rel="stylesheet" href="style.css" />
+        <script type="module" src="./script.ts"></script>
+    </head>
+    <body>
+        <header>
+            <h2>Вход</h2>
+        </header>
+        <div class="garland">
+            <div class="garland"></div>
+        </div>
+        <main>
+            <section class="login">
+                <p class="top-text">Войдите через почту или соцсети</p>
+                <form id="login-form" novalidate>
+                    <div class="input-login">
+                        <label for="email">Почта</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Введите почту"
+                            required
+                        />
+                    </div>
+                    <div class="input-pass">
+                        <label for="password">Пароль</label>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Введите пароль"
+                            required
+                        />
+                    </div>
+
+                    <div class="remember">
+                        <input type="checkbox" id="remember" name="remember" />
+                        <label for="remember">Запомнить меня</label>
+                    </div>
+
+                    <button type="submit">Войти</button>
+                    <p id="form-message"></p>
+                </form>
+
+                <div class="social-buttons">
+                    <button type="button">Google</button>
+                    <button type="button">VK</button>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>что то будет</p>
+        </footer>
+    </body>
+</html>
