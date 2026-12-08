@@ -30,12 +30,10 @@
 
 ## 2. Infrastructure
 
-На Unix из папки `Authorization` выполнить:
+С установленным Node.js `22.22.2` выполнить из папки `Authorization`:
 
 ```bash
 cd "2. Infrastructure"
-nvm install
-nvm use
 npm ci
 npm run serve
 ```
@@ -49,6 +47,8 @@ npm run serve
 #### Версия Node:
 
 Записал Node.js `22.22.2` в `.nvmrc` и `engines.node` в `package.json`. Это версия, которая стояла у меня. На Unix `nvm install` устанавливает её, а `nvm use` переключает на неё терминал. Версию npm `10.9.7` указал в `engines.npm`.
+
+Для обеих версий с инфраструктурой NVM нужен только если хочешь установить или переключить Node.js через менеджер версий. На Windows с установленным NVM for Windows укажи версию явно командами `nvm install 22.22.2` и `nvm use 22.22.2`.
 
 #### TypeScript:
 
@@ -74,12 +74,10 @@ npm run serve
 
 ## 3. React
 
-Из папки `Authorization`:
+С установленным Node.js `22.22.2` выполнить из папки `Authorization`:
 
 ```bash
 cd "3. React"
-nvm install
-nvm use
 npm ci
 npm run serve
 ```
